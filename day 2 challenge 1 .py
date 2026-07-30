@@ -1,0 +1,6 @@
+name = input("Enter your name ")
+print (f"Hello {name}")
+favourite_colour =input("what is your favorite colour ")
+favourite_game = input("which game you play in your free time ")
+print (f"your favorite colour is {favourite_colour}")
+print (F"Ohh.. you like to play au{favourite_game} in your free time ")
